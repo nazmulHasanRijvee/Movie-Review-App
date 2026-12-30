@@ -43,6 +43,7 @@ class AppBindings implements Bindings {
     // Networking
     // DioClient receives TokenManager so interceptors are fully wired.
     final dio = DioClient.getInstance(tokenManager: tokenManager);
+    
     Get.put<RestClient>(RestClient(dio), permanent: true);
 
     //
