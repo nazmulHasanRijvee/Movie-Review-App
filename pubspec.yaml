@@ -51,6 +51,9 @@ dependencies:
   # Logging
   pretty_dio_logger: ^1.4.0
   logger: ^2.7.0
+  # Responsive design
+  flutter_screenutil: ^5.9.3
+  intl: ^0.20.3
 
 dev_dependencies:
   flutter_test:

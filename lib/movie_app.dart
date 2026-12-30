@@ -1,5 +1,6 @@
 import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get_navigation/src/root/get_material_app.dart';
 import 'package:get/utils.dart';
 
@@ -13,14 +14,21 @@ class MovieApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
-      title: 'Movie Review',
-      theme: context.theme,
-      darkTheme: context.darkTheme,
-      themeMode: ThemeMode.system,
-      initialRoute: AppRoutes.splash,
-      initialBinding: AppBindings(),
-      getPages: AppPages.routes,
+    return ScreenUtilInit(
+      designSize: const Size(360, 690),
+      minTextAdapt: true,
+      splitScreenMode: true,
+      builder: (BuildContext context, Widget? child) {
+        return GetMaterialApp(
+          title: 'Movie Review',
+          theme: context.theme,
+          darkTheme: context.darkTheme,
+          themeMode: ThemeMode.system,
+          initialRoute: AppRoutes.splash,
+          initialBinding: AppBindings(),
+          getPages: AppPages.routes,
+        );
+      }
     );
   }
 }
