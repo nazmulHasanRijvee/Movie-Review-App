@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../../core/utils/asset_paths.dart';
-import '../../../core/routes/app_routes.dart';
+import '../../../core/routes/routes.dart';
 import '../controllers/home_controller.dart';
 
 class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {

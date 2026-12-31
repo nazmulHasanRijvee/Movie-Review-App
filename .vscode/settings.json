@@ -4,5 +4,7 @@
   "editor.fontFamily": "JetBrains Mono, Consolas, 'Courier New', monospace",
   "editor.lineHeight": 22,
   "editor.fontWeight": "300",
+  "editor.bracketPairColorization.enabled": true,
   "dart.flutterSdkPath": ".fvm/versions/3.44.9",
+  "workbench.colorTheme": "Default Dark+",
 }

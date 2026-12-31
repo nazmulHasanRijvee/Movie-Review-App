@@ -2,7 +2,7 @@ import 'package:cinephiler/src/data/services/network/auth/token_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import '../../../core/routes/app_routes.dart';
+import '../../../core/routes/routes.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_strings.dart';
 // import '../../../core/services/deep_link_services.dart';

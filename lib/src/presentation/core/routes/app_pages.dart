@@ -12,7 +12,7 @@ import '../../features/search_movie/bindings/search_bindings.dart';
 import '../../features/search_movie/views/search_screen.dart';
 import '../../features/splash/views/splash_screen.dart';
 import '../middlewares/auth_middleware.dart';
-import 'app_routes.dart';
+import 'routes.dart';
 
 class AppPages {
   static final List<GetPage> routes = [

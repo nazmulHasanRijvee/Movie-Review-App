@@ -5,7 +5,7 @@ import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:get/get_state_manager/src/rx_flutter/rx_obx_widget.dart';
 
-import '../../../../core/routes/app_routes.dart';
+import '../../../../core/routes/routes.dart';
 import '../../../../../core/constants/app_strings.dart';
 import '../controllers/login_controller.dart';
 import '../../../../core/widgets/button_loading_indicator.dart';

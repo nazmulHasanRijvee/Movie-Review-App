@@ -5,7 +5,7 @@ import 'package:get/get.dart';
 import '../../../../data/models/movie_model.dart';
 import '../../../../data/models/user_model.dart';
 import '../../../../data/repositories/auth_repository_impl.dart';
-import '../../../core/routes/app_routes.dart';
+import '../../../core/routes/routes.dart';
 import '../controllers/home_controller.dart';
 import '../widgets/home_app_bar.dart';
 import '../widgets/movie_card.dart';

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../data/services/network/auth/token_manager.dart';
-import '../routes/app_routes.dart';
+import '../routes/routes.dart';
 
 /// Route guard that prevents unauthenticated users from accessing protected screens.
 class AuthMiddleware extends GetMiddleware {

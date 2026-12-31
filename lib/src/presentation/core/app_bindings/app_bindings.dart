@@ -1,5 +1,5 @@
 import 'package:cinephiler/src/data/repositories/auth_repository_impl.dart';
-import 'package:cinephiler/src/presentation/core/routes/app_routes.dart';
+import 'package:cinephiler/src/presentation/core/routes/routes.dart';
 import 'package:get/get.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

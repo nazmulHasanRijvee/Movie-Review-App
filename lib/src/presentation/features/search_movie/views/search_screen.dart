@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:cinephiler/src/presentation/core/routes/app_routes.dart';
+import 'package:cinephiler/src/presentation/core/routes/routes.dart';
 
 import '../../../../core/constants/app_colors.dart';
 import '../controllers/search_movie_controller.dart';

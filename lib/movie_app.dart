@@ -6,18 +6,20 @@ import 'package:get/utils.dart';
 
 import 'src/presentation/core/app_bindings/app_bindings.dart';
 import 'src/presentation/core/routes/app_pages.dart';
-import 'src/presentation/core/routes/app_routes.dart';
+import 'src/presentation/core/routes/routes.dart';
 
 class MovieApp extends StatelessWidget {
   const MovieApp({super.key});
 
-  // This widget is the root of your application.
+  // This widget is the root of our application.
   @override
   Widget build(BuildContext context) {
+
     return ScreenUtilInit(
       designSize: const Size(360, 690),
       minTextAdapt: true,
       splitScreenMode: true,
+
       builder: (BuildContext context, Widget? child) {
         return GetMaterialApp(
           title: 'Movie Review',
