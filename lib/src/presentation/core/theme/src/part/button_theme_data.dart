@@ -7,20 +7,18 @@ class _FilledButtonLightThemeData with ThemeExtensions {
   FilledButtonThemeData call() {
     return FilledButtonThemeData(
       style: ButtonStyle(
-        shape: (WidgetStatePropertyAll<RoundedRectangleBorder>(
+        shape: WidgetStatePropertyAll<RoundedRectangleBorder>(
           RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(const Dimensions().radius.md),
+            borderRadius: BorderRadius.circular(dimensions.radius.md.r),
           ),
-        )),
+        ),
         padding: WidgetStateProperty.all(
-          EdgeInsets.symmetric(horizontal: dimensions.spacing.xl),
+          EdgeInsets.symmetric(horizontal: dimensions.spacing.xl.w),
         ),
         minimumSize: WidgetStateProperty.all(
-          Size(dimensions.sizes.xl, dimensions.sizes.md2),
+          Size(dimensions.sizes.xl.w, dimensions.sizes.md2.h),
         ),
-        textStyle: WidgetStateProperty.all(
-          const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-        ),
+        textStyle: WidgetStateProperty.all(textStyle.titleSmall),
       ),
     );
   }
@@ -40,14 +38,12 @@ class _FilledButtonDarkThemeData with ThemeExtensions {
           ),
         ),
         padding: WidgetStateProperty.all(
-          EdgeInsets.symmetric(horizontal: dimensions.spacing.xl),
+          EdgeInsets.symmetric(horizontal: dimensions.spacing.xl.w),
         ),
         minimumSize: WidgetStateProperty.all(
-          Size(dimensions.sizes.xl, dimensions.sizes.md2),
+          Size(dimensions.sizes.xl.w, dimensions.sizes.md2.h),
         ),
-        textStyle: WidgetStateProperty.all(
-          const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-        ),
+        textStyle: WidgetStateProperty.all(textStyle.titleSmall),
       ),
     );
   }
@@ -61,27 +57,16 @@ class _ElevatedButtonLightThemeData with ThemeExtensions {
     return ElevatedButtonThemeData(
       style: ButtonStyle(
         elevation: WidgetStateProperty.all(5),
-        backgroundColor: WidgetStateProperty.all(
-          const LightColorExtension().accent.yellow,
-        ),
+        backgroundColor: WidgetStateProperty.all(lightColor.accent.yellow),
         shape: WidgetStateProperty.all(
           RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(const Dimensions().radius.md),
-            // side: BorderSide(
-            //   color: lightColor.primary,
-            //   width: dimensions.spacing.xxs,
-            // ),
+            borderRadius: BorderRadius.circular(dimensions.radius.md.r),
           ),
         ),
-        // padding: WidgetStateProperty.all(
-        //   EdgeInsets.symmetric(horizontal: dimensions.spacing.xl),
-        // ),
-        // minimumSize: WidgetStateProperty.all(
-        //   Size(double.infinity, dimensions.spacing.xxl),
-        // ),
-        // textStyle: WidgetStateProperty.all(
-        //   const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-        // ),
+        minimumSize: WidgetStateProperty.all(
+          Size(dimensions.sizes.xl.w, dimensions.sizes.md2.h),
+        ),
+        textStyle: WidgetStateProperty.all(textStyle.button),
       ),
     );
   }
@@ -93,37 +78,27 @@ class _ElevatedButtonDarkThemeData with ThemeExtensions {
     return ElevatedButtonThemeData(
       style: ButtonStyle(
         elevation: WidgetStateProperty.all(5),
-        backgroundColor: WidgetStateProperty.all(
-          const DarkColorExtension().accent.yellow,
-        ),
+        backgroundColor: WidgetStateProperty.all(darkColor.accent.yellow),
         shape: WidgetStateProperty.all(
           RoundedRectangleBorder(
-            borderRadius: .circular(const Dimensions().radius.md),
-            // side: BorderSide(
-            //   color: darkColor.primary,
-            //   width: dimensions.spacing.xxs,
-            // ),
+            borderRadius: BorderRadius.circular(dimensions.radius.md.r),
           ),
         ),
-        // padding: WidgetStateProperty.all(
-        //   EdgeInsets.symmetric(horizontal: dimensions.spacing.xl),
-        // ),
-        // minimumSize: WidgetStateProperty.all(
-        //   Size(double.infinity, dimensions.spacing.xxl),
-        // ),
-        // textStyle: WidgetStateProperty.all(
-        //   const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-        // ),
+        minimumSize: WidgetStateProperty.all(
+          Size(dimensions.sizes.xl.w, dimensions.sizes.md2.h),
+        ),
+        textStyle: WidgetStateProperty.all(textStyle.button),
       ),
     );
   }
 }
 
 /// Outlined Button
+///
 /// Light Theme
 class _OutlinedButtonLightThemeData with ThemeExtensions {
   OutlinedButtonThemeData call() {
-    final accentColor = const LightColorExtension().accent;
+    final accentColor = lightColor.accent;
 
     return OutlinedButtonThemeData(
       style: ButtonStyle(
@@ -131,23 +106,27 @@ class _OutlinedButtonLightThemeData with ThemeExtensions {
         side: WidgetStateProperty.all(
           BorderSide(
             color: accentColor.yellow,
-            width: const Dimensions().spacing.xxxs,
+            width: dimensions.spacing.xxs,
           ),
         ),
         shape: WidgetStateProperty.all(
           RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(const Dimensions().radius.md),
+            borderRadius: BorderRadius.circular(dimensions.radius.md.r),
           ),
         ),
+        minimumSize: WidgetStateProperty.all(
+          Size(dimensions.sizes.xl.w, dimensions.sizes.md2.h),
+        ),
+        textStyle: WidgetStateProperty.all(textStyle.button),
       ),
     );
   }
 }
 
-/// Light Theme
+/// Dark Theme
 class _OutlinedButtonDarkThemeData with ThemeExtensions {
   OutlinedButtonThemeData call() {
-    final accentColor = const DarkColorExtension().accent;
+    final accentColor = darkColor.accent;
 
     return OutlinedButtonThemeData(
       style: ButtonStyle(
@@ -155,14 +134,18 @@ class _OutlinedButtonDarkThemeData with ThemeExtensions {
         side: WidgetStateProperty.all(
           BorderSide(
             color: accentColor.yellow,
-            width: const Dimensions().spacing.xxxs,
+            width: dimensions.spacing.xxs,
           ),
         ),
         shape: WidgetStateProperty.all(
           RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(const Dimensions().radius.md),
+            borderRadius: BorderRadius.circular(dimensions.radius.md.r),
           ),
         ),
+        minimumSize: WidgetStateProperty.all(
+          Size(dimensions.sizes.xl.w, dimensions.sizes.md2.h),
+        ),
+        textStyle: WidgetStateProperty.all(textStyle.button),
       ),
     );
   }
@@ -177,7 +160,7 @@ class _TextButtonLightThemeData with ThemeExtensions {
       style: ButtonStyle(
         foregroundColor: WidgetStatePropertyAll(lightColor.text.secondary),
         textStyle: WidgetStateProperty.all(
-          const TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
+          textStyle.labelLarge.copyWith(fontWeight: FontWeight.w500),
         ),
       ),
     );
@@ -191,7 +174,7 @@ class _TextButtonDarkThemeData with ThemeExtensions {
       style: ButtonStyle(
         foregroundColor: WidgetStatePropertyAll(darkColor.text.secondary),
         textStyle: WidgetStateProperty.all(
-          const TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
+          textStyle.labelLarge.copyWith(fontWeight: FontWeight.w500),
         ),
       ),
     );

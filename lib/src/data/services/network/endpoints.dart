@@ -1,9 +1,6 @@
 class Endpoints {
   static const baseUrl = String.fromEnvironment("BASE_URL");
 
-  /// Alias used by TokenManager so the call-site is self-documenting.
-  static const String base = baseUrl;
-
   static const String apiKey = String.fromEnvironment(
     "API_KEY",
     defaultValue: '',

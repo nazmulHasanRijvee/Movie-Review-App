@@ -59,6 +59,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   build_runner: ^2.4.13
+  flutter_gen_runner: ^5.15.1
   json_serializable: ^6.13.0
   retrofit_generator: ^10.2.1
 
@@ -110,3 +111,8 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+# flutter_gen for Assets generation
+flutter_gen:
+  output: lib/src/core/gen/
+  line_length: 80

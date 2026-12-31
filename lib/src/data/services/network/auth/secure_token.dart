@@ -29,6 +29,7 @@ class SecureTokenStore implements TokenStore {
       return await _storage.read(key: _keyFor(key));
     } catch (e, stackTrace) {
       AppLogger.error('SecureTokenStore.read($key) failed: $e\n$stackTrace');
+
       return null;
     }
   }

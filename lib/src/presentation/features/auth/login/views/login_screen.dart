@@ -1,10 +1,9 @@
 import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
 
 import '../widgets/login_background.dart';
 import '../widgets/login_card.dart';
-import '../widgets/movie_app_logo.dart';
+import '../../../../core/widgets/movie_app_logo.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -23,19 +22,27 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+
     return LoginBackground(
       child: Scaffold(
         backgroundColor: Colors.transparent,
+
         body: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 18.0),
+
           child: Center(
             child: Column(
               mainAxisAlignment: .end,
+
               children: [
                 const SizedBox(height: 40),
+
                 buildTopRow(context),
+
                 const Spacer(),
+
                 const LoginCard(),
+
                 const SizedBox(height: 60),
               ],
             ),
@@ -51,6 +58,7 @@ class _LoginScreenState extends State<LoginScreen> {
       spacing: 10,
       children: [
         MovieAppLogo(width: 65, height: 65),
+        
         Text('CINEPHILER', style: context.textStyle.brand),
       ],
     );

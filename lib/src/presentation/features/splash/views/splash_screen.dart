@@ -1,4 +1,5 @@
 import 'package:cinephiler/src/data/services/network/auth/token_manager.dart';
+import 'package:cinephiler/src/presentation/core/widgets/movie_app_logo.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -6,7 +7,6 @@ import 'package:get/get.dart';
 import '../../../core/routes/routes.dart';
 import '../../../../core/constants/app_strings.dart';
 // import '../../../core/services/deep_link_services.dart';
-import '../../../../core/utils/asset_paths.dart';
 import '../../../core/theme/theme.dart';
 
 class SplashScreen extends StatefulWidget {
@@ -18,7 +18,6 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
-
   late AnimationController _animationController;
   late Animation<double> _fadeAnimation;
 
@@ -60,7 +59,6 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   Widget build(BuildContext context) {
-
     final sizes = context.sizes;
 
     return Scaffold(
@@ -75,27 +73,12 @@ class _SplashScreenState extends State<SplashScreen>
             mainAxisSize: MainAxisSize.min,
 
             children: [
-              Container(
-                height: sizes.xxxl.h,
-                width: sizes.xxxl.w,
-
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.2),
-                  shape: .circle,
-                ),
-
-                child: Image.asset(
-                  AssetPaths.movieAppLogo,
-                  height: sizes.xl.h,
-                  width: sizes.xl.w,
-                ),
+              MovieAppLogo(
+                width: sizes.xxl.w,
+                height: sizes.xxl.h
               ),
 
-              Text(
-                AppStrings.appName,
-
-                style: context.textStyle.brand,
-              ),
+              Text(AppStrings.appName, style: context.textStyle.brand),
             ],
           ),
         ),

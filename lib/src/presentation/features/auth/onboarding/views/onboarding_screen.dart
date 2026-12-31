@@ -1,5 +1,6 @@
 import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
 import '../../../../core/routes/routes.dart';
@@ -21,16 +22,18 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
 
   @override
   Widget build(BuildContext context) {
+
     return Scaffold(
       body: Column(
+        
         children: [
           OnboardingStack(),
 
-          const SizedBox(height: 10),
+          10.verticalSpace,
 
           buildOnboardingText(context),
 
-          const SizedBox(height: 90),
+          90.verticalSpace,
 
           OnboardingElevatedButton(onPressed: getToken),
         ],
@@ -41,7 +44,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
   /// Build onboarding text
   Widget buildOnboardingText(BuildContext context) {
     return SizedBox(
-      width: 250,
+      width: 250.w,
       child: Text(
         AppStrings.onboardingText,
         style: context.textStyle.titleMedium,
@@ -58,6 +61,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
       Get.toNamed(Routes.login.path, arguments: _controller.requestToken);
     } else {
       if (!mounted) return;
+      
       showSnackBar(
         context: context,
         text: _controller.errorMessage ?? '',

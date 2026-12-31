@@ -5,10 +5,9 @@ import '../../../../../data/services/network/api_handler.dart';
 import '../../../../../data/services/network/rest_client.dart';
 
 class OnboardingController extends GetxController {
+  OnboardingController({required this.restClient});
   // final ApiService apiService;
   final RestClient restClient;
-
-  OnboardingController({required this.restClient});
 
   final RxBool _isLoading = false.obs;
   String? _errorMessage;
@@ -24,15 +23,19 @@ class OnboardingController extends GetxController {
 
     await Api.call(
       action: restClient.getRequestToken(),
+
       onSuccess: (data) {
         isSuccess = true;
         _errorMessage = null;
+
         if (data is Map<String, dynamic>) {
           _requestToken = data["request_token"] as String?;
         }
       },
+
       onError: (error) {
         isSuccess = false;
+        
         _errorMessage = error;
       },
     );

@@ -28,106 +28,112 @@ class Dimensions extends ThemeExtension<Dimensions> {
   }
 }
 
-/// Spacing design tokens used for gaps, padding, margin, etc.
+/// Spacing & stroke design tokens used for gaps, padding, margins, borders.
+///
+/// Values are raw logical pixels tuned to the Cinephiler Figma (360×800):
+/// apply `.verticalSpace` / `.horizontalSpace` / `.w` / `.h` at UI call sites.
+/// Keep border widths (`xxxs`, `xxs`) unscaled.
 class AppSpacing {
   const AppSpacing();
 
-  // ex. ex. extra small, 1.5 px
-  final double xxxs = 1.5;
+  /// 1 px — Figma standard border/divider stroke (inputs, cards, logger boxes)
+  final double xxxs = 1;
 
-  // extra extra small, 2 px
+  /// 2 px — Figma button outline stroke & tight star/logger spacing
   final double xxs = 2;
 
-  // extra small, 4 px
+  /// 4 px — Figma bottom-nav icon-to-label gap
   final double xs = 4;
 
-  /// small 2, 6 px
+  /// 6 px — Figma compact card metadata gap
   final double sm2 = 6;
 
-  // small, 8 px
+  /// 8 px — Figma movie-card internal spacing & navbar vertical padding
   final double sm = 8;
 
-  // medium, 12 px
+  /// 12 px — Standard mid gap (between Figma 10 logger gap & 13–16 margins)
   final double md = 12;
 
-  // large, 16 px
+  /// 16 px — Figma screen horizontal margin (Login/Home/Header: 13–18 px)
   final double lg = 16;
 
-  /// large 2, 20 px
+  /// 20 px — Figma bottom navbar horizontal item spacing
   final double lg2 = 20;
 
-  // extra large, 24 px
+  /// 24 px — Section / generous component spacing
   final double xl = 24;
 
-  // extra extra large, 32 px
+  /// 32 px — Large section break
   final double xxl = 32;
 
-  /// extra extra large2, 40 px
+  /// 40 px — Extra large vertical separation
   final double xxl2 = 40;
 
-  // extra extra extra large, 48 px
+  /// 48 px — Major layout spacing
   final double xxxl = 48;
 
-  // offset, 64 px
+  /// 64 px — Offset spacing
   final double offset = 64;
 }
 
-/// Border Radius design tokens
+/// Border Radius design tokens tuned to the Cinephiler Figma (360×800).
+///
+/// Apply `.r` at call sites so corners scale proportionally without stretching.
 class AppRadius {
   const AppRadius();
 
-  /// extra extra small, 2 px
+  /// 2 px — Micro rounding
   final double xxs = 2;
 
-  /// extra small, 4 px
+  /// 4 px — Checkbox & tiny tags (Figma Review screen small box: 4 px)
   final double xs = 4;
 
-  /// small, 8 px
+  /// 8 px — Movie poster cards (Figma: 52 uses)
   final double sm = 8;
 
-  /// medium, 12 px
-  final double md = 12;
+  /// 14 px — Buttons, text inputs, logger boxes (Figma: 55 uses)
+  final double md = 14;
 
-  /// large, 16 px
-  final double lg = 16;
+  /// 20 px — Large cards / review sheet (Figma Review card: 20 px)
+  final double lg = 20;
 
-  /// extra large, 24 px
-  final double xl = 24;
+  /// 40 px — Auth cards & rounded icon badges (Figma Login/Forgot PW: 40 px)
+  final double xl = 40;
 
-  /// Fully rounded / pill shape.
+  /// Fully rounded / pill shape (avatars, stadium buttons)
   final double pill = 999;
 }
 
-/// Component size design tokens.
-// Example:
-// Icon, IconButton, SizedBox for buttons, CircleAvatar, Container sizes etc.
+/// Component size design tokens tuned to the Cinephiler Figma (360×800).
+///
+/// Examples: icons, buttons, inputs, avatars, logos, bottom navbar.
 class AppSizes {
   const AppSizes();
 
-  /// extra small, 16 px
+  /// 16 px — Small inline icons & badges
   final double xs = 16;
 
-  /// small, 24 px
+  /// 24 px — Standard Iconly icons (bottom nav, search, header)
   final double sm = 24;
 
-  /// medium, 32 px
+  /// 32 px — Medium icons / compact controls (Figma Publish button: 36 px)
   final double md = 32;
 
-  /// medium 2, 40 px
+  /// 40 px — Default input & primary button height (Figma: all inputs & CTAs)
   final double md2 = 40;
 
-  /// large, 48 px
+  /// 48 px — Minimum accessible touch target / small avatar
   final double lg = 48;
 
-  /// large 2, 56 px
+  /// 56 px — Tall button / FAB / compact bar
   final double lg2 = 56;
 
-  /// extra large, 64 px
+  /// 64 px — User avatar / navbar reference (Figma: Avatar 60, Navbar 70)
   final double xl = 64;
 
-  /// extra extra large, 80 px
+  /// 80 px — Large thumbnail / header area
   final double xxl = 80;
 
-  /// extra extra extra large, 100 px
+  /// 100 px — Splash logo container
   final double xxxl = 100;
 }

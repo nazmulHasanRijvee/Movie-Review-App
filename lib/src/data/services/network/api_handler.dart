@@ -35,6 +35,7 @@ class Api {
         // if "message" is not null, call onError with the message and stop further processing
         if (message != null) {
           await onError(message.toString());
+          
           return;
         }
       }

@@ -3,7 +3,7 @@ part of '../theme_data.dart';
 class _InputDecorationLightTheme with ThemeExtensions {
   InputDecorationTheme call() {
     final BorderRadius borderRadius = BorderRadius.circular(
-      dimensions.radius.md,
+      dimensions.radius.md.r,
     );
 
     return InputDecorationTheme(
@@ -11,15 +11,15 @@ class _InputDecorationLightTheme with ThemeExtensions {
       filled: true,
       fillColor: lightColor.textFieldFillColor,
       contentPadding: EdgeInsets.symmetric(
-        vertical: dimensions.spacing.md,
-        horizontal: dimensions.spacing.lg,
+        vertical: dimensions.spacing.md.h,
+        horizontal: dimensions.spacing.lg.w,
       ),
       border: OutlineInputBorder(borderRadius: borderRadius),
       enabledBorder: OutlineInputBorder(
         borderRadius: borderRadius,
         borderSide: BorderSide(
           color: lightColor.textFieldBorderColor,
-          width: dimensions.spacing.xxs,
+          width: dimensions.spacing.xxxs,
         ),
       ),
       focusedBorder: OutlineInputBorder(
@@ -35,7 +35,7 @@ class _InputDecorationLightTheme with ThemeExtensions {
         borderRadius: borderRadius,
         borderSide: BorderSide(
           color: lightColor.border.withValues(alpha: 0.5),
-          width: dimensions.spacing.xxs,
+          width: dimensions.spacing.xxxs,
         ),
       ),
     );
@@ -45,7 +45,7 @@ class _InputDecorationLightTheme with ThemeExtensions {
 class _InputDecorationDarkTheme with ThemeExtensions {
   InputDecorationTheme call() {
     final BorderRadius borderRadius = BorderRadius.circular(
-      dimensions.radius.xs,
+      dimensions.radius.md.r,
     );
 
     return InputDecorationTheme(
@@ -53,15 +53,15 @@ class _InputDecorationDarkTheme with ThemeExtensions {
       filled: true,
       fillColor: darkColor.scaffoldBackground,
       contentPadding: EdgeInsets.symmetric(
-        vertical: dimensions.spacing.md,
-        horizontal: dimensions.spacing.lg,
+        vertical: dimensions.spacing.md.h,
+        horizontal: dimensions.spacing.lg.w,
       ),
       border: OutlineInputBorder(borderRadius: borderRadius),
       enabledBorder: OutlineInputBorder(
         borderRadius: borderRadius,
         borderSide: BorderSide(
           color: darkColor.border,
-          width: dimensions.spacing.xxs,
+          width: dimensions.spacing.xxxs,
         ),
       ),
       suffixIconColor: darkColor.icon,

@@ -43,12 +43,11 @@ class _LoginButtonState extends State<LoginButton> {
   // if succeeds then navigate to the HomeScreen
   Future<void> onPressed() async {
     final requestToken = Get.arguments as String;
+
     final isSuccess = await controller.startAuthentication(requestToken);
 
-    debugPrint('Running after authentication');
-
     if (isSuccess) {
-      debugPrint('Navigation Happening');
+
       Get.offAllNamed(Routes.home.path);
     }
   }
