@@ -22,15 +22,15 @@ class LoginCard extends StatelessWidget {
             const SizedBox(height: 50),
             Text(
               AppStrings.loginText,
-              style: context.textStyle.bodyLarge,
+              style: context.textStyle.headLineLarge,
             ),
 
             /// Telling the user to Sign in to continue
             const SizedBox(height: 10),
             Text(
               AppStrings.signInText,
-              style: context.textStyle.bodyLarge.copyWith(
-                fontWeight: .w500,
+              style: context.textStyle.bodyMedium.copyWith(
+                fontWeight: FontWeight.w600,
                 color: Colors.white.withAlpha(200),
               ),
             ),

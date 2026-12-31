@@ -33,7 +33,7 @@ class OnboardingElevatedButton extends StatelessWidget {
 
           return Text(
             'Get Started',
-            style: context.textStyle.bodyLarge.copyWith(
+            style: context.textStyle.button.copyWith(
               color: context.color.text.primary
             )
             );

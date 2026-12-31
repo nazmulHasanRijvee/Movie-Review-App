@@ -15,7 +15,7 @@ enum Routes {
   login('/login'),
   home('/home'),
   movieDetails('/movie-details'),
-  searchMovie('search-movie'),
+  searchMovie('/search-movie'),
   profile('/profile/:userId'), // dynamic
   notFound('/404');
 

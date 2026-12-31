@@ -1,3 +1,4 @@
+import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -50,7 +51,7 @@ class _LoginScreenState extends State<LoginScreen> {
       spacing: 10,
       children: [
         MovieAppLogo(width: 65, height: 65),
-        Text('CINEPHILER', style: context.theme.textTheme.bodyLarge),
+        Text('CINEPHILER', style: context.textStyle.brand),
       ],
     );
   }

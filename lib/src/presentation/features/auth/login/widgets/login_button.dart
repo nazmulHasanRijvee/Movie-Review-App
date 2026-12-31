@@ -32,7 +32,7 @@ class _LoginButtonState extends State<LoginButton> {
               ? const ButtonLoadingIndicator()
               : Text(
                   AppStrings.loginText,
-                  style: context.textStyle.bodyLarge,
+                  style: context.textStyle.button,
                 ),
         ),
       ),

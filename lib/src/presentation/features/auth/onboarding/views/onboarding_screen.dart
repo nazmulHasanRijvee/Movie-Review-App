@@ -44,7 +44,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
       width: 250,
       child: Text(
         AppStrings.onboardingText,
-        style: context.textStyle.bodyLarge,
+        style: context.textStyle.titleMedium,
         textAlign: TextAlign.center,
       ),
     );

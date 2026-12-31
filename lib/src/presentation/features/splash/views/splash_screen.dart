@@ -1,12 +1,13 @@
 import 'package:cinephiler/src/data/services/network/auth/token_manager.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
 import '../../../core/routes/routes.dart';
-import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_strings.dart';
 // import '../../../core/services/deep_link_services.dart';
 import '../../../../core/utils/asset_paths.dart';
+import '../../../core/theme/theme.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -17,16 +18,19 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
+
   late AnimationController _animationController;
   late Animation<double> _fadeAnimation;
 
   @override
   void initState() {
     super.initState();
+
     _animationController = AnimationController(
       vsync: this,
       duration: Duration(seconds: 2),
     );
+
     _fadeAnimation = Tween<double>(begin: 0, end: 1).animate(
       CurvedAnimation(parent: _animationController, curve: Curves.easeInOut),
     );
@@ -56,18 +60,25 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   Widget build(BuildContext context) {
+
+    final sizes = context.sizes;
+
     return Scaffold(
-      backgroundColor: AppColors.primary,
+      backgroundColor: context.color.primary,
+
       body: Center(
         child: FadeTransition(
           opacity: _fadeAnimation,
+
           child: Column(
-            spacing: 24,
+            spacing: context.spacing.xl.h,
             mainAxisSize: MainAxisSize.min,
+
             children: [
               Container(
-                height: 100,
-                width: 100,
+                height: sizes.xxxl.h,
+                width: sizes.xxxl.w,
+
                 decoration: BoxDecoration(
                   color: Colors.white.withValues(alpha: 0.2),
                   shape: .circle,
@@ -75,17 +86,15 @@ class _SplashScreenState extends State<SplashScreen>
 
                 child: Image.asset(
                   AssetPaths.movieAppLogo,
-                  height: 60,
-                  width: 60,
+                  height: sizes.xl.h,
+                  width: sizes.xl.w,
                 ),
               ),
+
               Text(
                 AppStrings.appName,
-                style: TextStyle(
-                  fontSize: 26,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.white,
-                ),
+
+                style: context.textStyle.brand,
               ),
             ],
           ),

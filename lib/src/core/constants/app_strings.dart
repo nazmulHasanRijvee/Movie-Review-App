@@ -1,7 +1,7 @@
 class AppStrings {
   const AppStrings._();
 
-  static const String appName = 'Movie Review App';
+  static const String appName = 'CINEPHILER';
 
   // Onboarding screen
   static const onboardingText =

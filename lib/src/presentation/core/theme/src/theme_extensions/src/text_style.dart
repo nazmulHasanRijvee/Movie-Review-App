@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class TextStyleExtension extends ThemeExtension<TextStyleExtension> {
@@ -7,17 +8,17 @@ class TextStyleExtension extends ThemeExtension<TextStyleExtension> {
   /// HEADLINES
   TextStyle get headLineLarge {
     return GoogleFonts.poppins(
-      height: 1.40,
-      fontSize: 24,
+      height: 1.25,
+      fontSize: 30.sp,
       letterSpacing: 0,
-      fontWeight: FontWeight.w600,
+      fontWeight: FontWeight.w700,
     );
   }
 
   TextStyle get headLineMedium {
     return GoogleFonts.poppins(
-      height: 1.40,
-      fontSize: 20,
+      height: 1.30,
+      fontSize: 24.sp,
       letterSpacing: 0,
       fontWeight: FontWeight.w600,
     );
@@ -25,34 +26,37 @@ class TextStyleExtension extends ThemeExtension<TextStyleExtension> {
 
   TextStyle get headLineSmall {
     return GoogleFonts.poppins(
-      height: 1.33,
-      fontSize: 18,
+      height: 1.30,
+      fontSize: 22.sp,
       letterSpacing: 0,
-      fontWeight: FontWeight.w500,
+      fontWeight: FontWeight.w700,
     );
   }
 
   /// TITLES
   TextStyle get titleLarge {
     return GoogleFonts.poppins(
-      height: 1.25,
-      fontSize: 34,
+      height: 1.30,
+      fontSize: 20.sp,
+      letterSpacing: 0,
       fontWeight: FontWeight.w700,
     );
   }
 
   TextStyle get titleMedium {
     return GoogleFonts.poppins(
-      height: 1.25,
-      fontSize: 28,
-      fontWeight: FontWeight.w600,
+      height: 1.30,
+      fontSize: 18.sp,
+      letterSpacing: 0.45,
+      fontWeight: FontWeight.w700,
     );
   }
 
   TextStyle get titleSmall {
     return GoogleFonts.poppins(
-      height: 1.30,
-      fontSize: 26,
+      height: 1.35,
+      fontSize: 16.sp,
+      letterSpacing: 0,
       fontWeight: FontWeight.w600,
     );
   }
@@ -60,16 +64,17 @@ class TextStyleExtension extends ThemeExtension<TextStyleExtension> {
   /// BODY TEXT
   TextStyle get bodyLarge {
     return GoogleFonts.poppins(
-      height: 1.50,
-      fontSize: 20,
-      fontWeight: FontWeight.w700,
+      height: 1.45,
+      fontSize: 14.sp,
+      letterSpacing: 0,
+      fontWeight: FontWeight.w400,
     );
   }
 
   TextStyle get bodyMedium {
     return GoogleFonts.poppins(
-      height: 1.45,
-      fontSize: 14,
+      height: 1.42,
+      fontSize: 12.sp,
       letterSpacing: 0,
       fontWeight: FontWeight.w400,
     );
@@ -77,8 +82,8 @@ class TextStyleExtension extends ThemeExtension<TextStyleExtension> {
 
   TextStyle get bodySmall {
     return GoogleFonts.poppins(
-      height: 1.42,
-      fontSize: 12,
+      height: 1.35,
+      fontSize: 10.sp,
       letterSpacing: 0,
       fontWeight: FontWeight.w400,
     );
@@ -87,28 +92,47 @@ class TextStyleExtension extends ThemeExtension<TextStyleExtension> {
   /// LABELS
   TextStyle get labelLarge {
     return GoogleFonts.poppins(
-      height: 1.15,
-      fontSize: 16,
-      letterSpacing: 1,
-      fontWeight: FontWeight.w500,
+      height: 1.20,
+      fontSize: 14.sp,
+      letterSpacing: 0,
+      fontWeight: FontWeight.w600,
     );
   }
 
   TextStyle get labelMedium {
     return GoogleFonts.poppins(
-      height: 1.15,
-      fontSize: 14,
-      letterSpacing: 1,
-      fontWeight: FontWeight.w500,
+      height: 1.20,
+      fontSize: 12.sp,
+      letterSpacing: 0,
+      fontWeight: FontWeight.w600,
     );
   }
 
   TextStyle get labelSmall {
     return GoogleFonts.poppins(
-      height: 1.15,
-      fontSize: 12,
-      letterSpacing: 1,
+      height: 1.20,
+      fontSize: 10.sp,
+      letterSpacing: 0,
       fontWeight: FontWeight.w500,
+    );
+  }
+
+  /// BRAND & BUTTONS
+  TextStyle get brand {
+    return GoogleFonts.khand(
+      height: 1.15,
+      fontSize: 24.sp,
+      letterSpacing: 0,
+      fontWeight: FontWeight.w600,
+    );
+  }
+
+  TextStyle get button {
+    return GoogleFonts.poppins(
+      height: 1.20,
+      fontSize: 16.sp,
+      letterSpacing: 0.4,
+      fontWeight: FontWeight.w800,
     );
   }
 
