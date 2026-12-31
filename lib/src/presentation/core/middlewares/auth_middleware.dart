@@ -12,12 +12,12 @@ class AuthMiddleware extends GetMiddleware {
   @override
   RouteSettings? redirect(String? route) {
     if (!Get.isRegistered<TokenManager>()) {
-      return const RouteSettings(name: AppRoutes.onboarding);
+      return RouteSettings(name: Routes.onboarding.path);
     }
 
     final tokenManager = Get.find<TokenManager>();
     final isLoggedIn = tokenManager.hasSessionSync;
 
-    return isLoggedIn ? null : const RouteSettings(name: AppRoutes.onboarding);
+    return isLoggedIn ? null : RouteSettings(name: Routes.onboarding.path);
   }
 }

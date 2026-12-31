@@ -24,11 +24,11 @@ class MovieApp extends StatelessWidget {
           theme: context.theme,
           darkTheme: context.darkTheme,
           themeMode: ThemeMode.system,
-          initialRoute: AppRoutes.splash,
+          initialRoute: Routes.splash.path,
           initialBinding: AppBindings(),
           getPages: AppPages.routes,
         );
-      }
+      },
     );
   }
 }

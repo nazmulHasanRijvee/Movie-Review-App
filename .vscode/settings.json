@@ -1,5 +1,8 @@
 {
   "window.zoomLevel": 0,
-  "editor.fontSize": 17.4,
+  "editor.fontSize": 17.25,
+  "editor.fontFamily": "JetBrains Mono, Consolas, 'Courier New', monospace",
+  "editor.lineHeight": 22,
+  "editor.fontWeight": "300",
   "dart.flutterSdkPath": ".fvm/versions/3.44.9",
 }

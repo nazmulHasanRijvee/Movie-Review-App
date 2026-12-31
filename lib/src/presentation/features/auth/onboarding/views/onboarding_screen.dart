@@ -55,7 +55,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
     final isSuccess = await _controller.getRequestToken();
 
     if (isSuccess) {
-      Get.toNamed(AppRoutes.login, arguments: _controller.requestToken);
+      Get.toNamed(Routes.login.path, arguments: _controller.requestToken);
     } else {
       if (!mounted) return;
       showSnackBar(

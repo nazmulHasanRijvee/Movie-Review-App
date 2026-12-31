@@ -42,9 +42,9 @@ class _SplashScreenState extends State<SplashScreen>
     final isLoggedIn = await Get.find<TokenManager>().hasSession;
 
     if (isLoggedIn) {
-      Get.offNamed(AppRoutes.home);
+      Get.offNamed(Routes.home.path);
     } else {
-      Get.offNamed(AppRoutes.onboarding);
+      Get.offNamed(Routes.onboarding.path);
     }
   }
 

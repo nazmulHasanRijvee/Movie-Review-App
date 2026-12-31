@@ -89,7 +89,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 movie: data[index],
 
                 onTap: () {
-                  Get.toNamed(AppRoutes.movieDetails, arguments: data[index]);
+                  Get.toNamed(Routes.movieDetails.path, arguments: data[index]);
                 },
               );
             },

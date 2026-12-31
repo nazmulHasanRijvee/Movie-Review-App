@@ -45,7 +45,7 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
       actions: [
         IconButton(
           onPressed: () {
-            Get.toNamed(AppRoutes.searchMovie);
+            Get.toNamed(Routes.searchMovie.path);
           },
           icon: Icon(Icons.search, color: Colors.white),
         ),
@@ -56,7 +56,7 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
 
             if (!isSuccess) return;
 
-            Get.offAllNamed(AppRoutes.onboarding);
+            Get.offAllNamed(Routes.onboarding.path);
           },
           icon: Icon(Icons.exit_to_app_rounded, color: Colors.white),
         ),

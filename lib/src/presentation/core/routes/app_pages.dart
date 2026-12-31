@@ -16,31 +16,39 @@ import 'app_routes.dart';
 
 class AppPages {
   static final List<GetPage> routes = [
-    GetPage(name: AppRoutes.splash, page: () => const SplashScreen()),
     GetPage(
-      name: AppRoutes.onboarding,
+      name: Routes.splash.path,
+      page: () => const SplashScreen()
+    ),
+
+    GetPage(
+      name: Routes.onboarding.path,
       page: () => const OnBoardingScreen(),
       binding: OnboardingBindings(),
     ),
+
     GetPage(
-      name: AppRoutes.login,
+      name: Routes.login.path,
       page: () => const LoginScreen(),
       binding: LoginBindings(),
     ),
+
     GetPage(
-      name: AppRoutes.home,
+      name: Routes.home.path,
       page: () => const HomeScreen(),
       binding: HomeBindings(),
       middlewares: [AuthMiddleware()],
     ),
+
     GetPage(
-      name: AppRoutes.movieDetails,
+      name: Routes.movieDetails.path,
       page: () => const MovieDetailsScreen(),
       binding: MovieDetailsBindings(),
       middlewares: [AuthMiddleware()],
     ),
+    
     GetPage(
-      name: AppRoutes.searchMovie,
+      name: Routes.searchMovie.path,
       page: () => const SearchScreen(),
       binding: SearchBindings(),
       middlewares: [AuthMiddleware()],

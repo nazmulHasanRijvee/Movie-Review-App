@@ -31,8 +31,9 @@ class AppBindings implements Bindings {
         onSessionExpired: () async {
           await Get.find<AuthRepositoryImpl>().clearUserData();
 
-          if (Get.currentRoute != AppRoutes.onboarding) {
-            Get.offAllNamed(AppRoutes.onboarding);
+          if (Get.currentRoute != Routes.onboarding.path) {
+            Get.offAllNamed(Routes.onboarding.path);
+
             Get.snackbar('Session Expired', 'Please sign in again.');
           }
         },
@@ -43,10 +44,10 @@ class AppBindings implements Bindings {
     // Networking
     // DioClient receives TokenManager so interceptors are fully wired.
     final dio = DioClient.getInstance(tokenManager: tokenManager);
-    
+
     Get.put<RestClient>(RestClient(dio), permanent: true);
 
-    //
+    // Authentication Repo
     Get.put<AuthRepositoryImpl>(
       AuthRepositoryImpl(
         cacheService: Get.find<CacheService>(),

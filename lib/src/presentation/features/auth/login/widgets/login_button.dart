@@ -49,7 +49,7 @@ class _LoginButtonState extends State<LoginButton> {
 
     if (isSuccess) {
       debugPrint('Navigation Happening');
-      Get.offAllNamed(AppRoutes.home);
+      Get.offAllNamed(Routes.home.path);
     }
   }
 }

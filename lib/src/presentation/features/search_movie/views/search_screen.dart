@@ -78,7 +78,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       movie: controller.searchResults[index],
                       onTap: () {
                         Get.toNamed(
-                          AppRoutes.movieDetails,
+                          Routes.movieDetails.path,
                           arguments: controller.searchResults[index],
                         );
                       },
