@@ -1,6 +1,6 @@
+import 'package:cinephiler/src/core/gen/assets.gen.dart';
+import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
-
-import '../../../../../core/utils/asset_paths.dart';
 
 class LoginBackground extends StatelessWidget {
   final Widget child;
@@ -9,12 +9,19 @@ class LoginBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
     return Stack(
       children: [
         Positioned.fill(
-          child: Image.asset(AssetPaths.loginBackground, fit: BoxFit.cover),
+          child: Assets.images.loginBg.image(fit: .cover)
         ),
-        Positioned.fill(child: Container(color: Colors.black26)),
+
+        Positioned.fill(
+          child: Container(
+            color: context.color.textFieldFillColor.withValues(alpha: 0.45)
+            )
+          ),
+        
         child,
       ],
     );

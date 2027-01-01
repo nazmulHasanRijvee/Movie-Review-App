@@ -1,5 +1,6 @@
 import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
@@ -22,17 +23,22 @@ class _LoginButtonState extends State<LoginButton> {
 
   @override
   Widget build(BuildContext context) {
+
     return SizedBox(
-      width: 260,
-      height: 50,
+      width: 260.w,
+      height: 50.h,
+
       child: Obx(
         () => OutlinedButton(
           onPressed: controller.isLoading ? null : onPressed,
+          
           child: controller.isLoading
               ? const ButtonLoadingIndicator()
               : Text(
                   AppStrings.loginText,
-                  style: context.textStyle.button,
+                  style: context.textStyle.button.copyWith(
+                    color: context.color.text.primary
+                  ),
                 ),
         ),
       ),

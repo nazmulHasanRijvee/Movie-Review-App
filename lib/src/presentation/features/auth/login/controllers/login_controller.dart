@@ -112,8 +112,6 @@ class LoginController extends GetxController {
         state == AppLifecycleState.inactive) {
       _appWentToBackground = true;
 
-      debugPrint('OAuth: App went to background');
-
       return;
     }
 
