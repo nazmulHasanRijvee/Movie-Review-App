@@ -54,6 +54,8 @@ dependencies:
   # Responsive design
   flutter_screenutil: ^5.9.3
   intl: ^0.20.3
+  # Network image caching
+  cached_network_image: ^4.1.2
 
 dev_dependencies:
   flutter_test:

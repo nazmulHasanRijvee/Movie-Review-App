@@ -8,7 +8,6 @@ class OnboardingStack extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
     return SizedBox(
       width: double.infinity,
       height: 500.h,
@@ -22,14 +21,10 @@ class OnboardingStack extends StatelessWidget {
           Positioned(
             top: 300.h,
             left: MediaQuery.sizeOf(context).width / 3.8,
-            child: MovieAppLogo(
-              width: 180.w,
-              height: 180.h
-              ),
+            child: MovieAppLogo(width: 180.w, height: 180.h),
           ),
         ],
       ),
     );
   }
-
 }

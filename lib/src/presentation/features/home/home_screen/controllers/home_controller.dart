@@ -4,7 +4,7 @@ import 'package:cinephiler/src/data/services/network/rest_client.dart';
 import 'package:cinephiler/src/data/models/movie_model.dart';
 import 'package:cinephiler/src/data/models/movie_response.dart';
 
-import '../../../../data/services/network/api_handler.dart';
+import '../../../../../data/services/network/api_handler.dart';
 
 class HomeController extends GetxController {
   // DI

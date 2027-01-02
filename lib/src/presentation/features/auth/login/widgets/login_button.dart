@@ -23,7 +23,6 @@ class _LoginButtonState extends State<LoginButton> {
 
   @override
   Widget build(BuildContext context) {
-
     return SizedBox(
       width: 260.w,
       height: 50.h,
@@ -31,13 +30,13 @@ class _LoginButtonState extends State<LoginButton> {
       child: Obx(
         () => OutlinedButton(
           onPressed: controller.isLoading ? null : onPressed,
-          
+
           child: controller.isLoading
               ? const ButtonLoadingIndicator()
               : Text(
                   AppStrings.loginText,
                   style: context.textStyle.button.copyWith(
-                    color: context.color.text.primary
+                    color: context.color.text.primary,
                   ),
                 ),
         ),
@@ -53,7 +52,6 @@ class _LoginButtonState extends State<LoginButton> {
     final isSuccess = await controller.startAuthentication(requestToken);
 
     if (isSuccess) {
-
       Get.offAllNamed(Routes.home.path);
     }
   }

@@ -14,7 +14,6 @@ class LoginScreen extends StatefulWidget {
 }
 
 class _LoginScreenState extends State<LoginScreen> {
-
   @override
   Widget build(BuildContext context) {
     final spacing = context.spacing;
@@ -57,13 +56,10 @@ class _LoginScreenState extends State<LoginScreen> {
       children: [
         SizedBox(
           height: sizes.xl.h,
-          child: MovieAppLogo(width: sizes.xl.w, height: sizes.xl.h)
+          child: MovieAppLogo(width: sizes.xl.w, height: sizes.xl.h),
         ),
 
-        Text(
-          'CINEPHILER',
-          style: context.textStyle.brand
-        ),
+        Text('CINEPHILER', style: context.textStyle.brand),
       ],
     );
   }

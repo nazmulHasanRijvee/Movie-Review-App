@@ -41,7 +41,8 @@ class TokenManager {
 
     await _store.write(TokenKey.access, access);
 
-    if (refresh != null && refresh.isNotEmpty) await _store.write(TokenKey.refresh, refresh);
+    if (refresh != null && refresh.isNotEmpty)
+      await _store.write(TokenKey.refresh, refresh);
 
     _accessToken = access;
 
@@ -50,7 +51,7 @@ class TokenManager {
 
   Future<void> clearSession({bool notifyExpired = false}) async {
     await _ready;
-    
+
     final hadSession = _accessToken != null;
     await _store.clear();
 

@@ -104,10 +104,7 @@ class _OutlinedButtonLightThemeData with ThemeExtensions {
       style: ButtonStyle(
         backgroundColor: WidgetStateProperty.all(accentColor.yellow),
         side: WidgetStateProperty.all(
-          BorderSide(
-            color: accentColor.yellow,
-            width: dimensions.spacing.xxs,
-          ),
+          BorderSide(color: accentColor.yellow, width: dimensions.spacing.xxs),
         ),
         shape: WidgetStateProperty.all(
           RoundedRectangleBorder(
@@ -132,10 +129,7 @@ class _OutlinedButtonDarkThemeData with ThemeExtensions {
       style: ButtonStyle(
         backgroundColor: WidgetStateProperty.all(accentColor.yellow),
         side: WidgetStateProperty.all(
-          BorderSide(
-            color: accentColor.yellow,
-            width: dimensions.spacing.xxs,
-          ),
+          BorderSide(color: accentColor.yellow, width: dimensions.spacing.xxs),
         ),
         shape: WidgetStateProperty.all(
           RoundedRectangleBorder(

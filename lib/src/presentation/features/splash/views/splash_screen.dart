@@ -73,10 +73,7 @@ class _SplashScreenState extends State<SplashScreen>
             mainAxisSize: MainAxisSize.min,
 
             children: [
-              MovieAppLogo(
-                width: sizes.xxl.w,
-                height: sizes.xxl.h
-              ),
+              MovieAppLogo(width: sizes.xxxl.w, height: sizes.xxxl.h),
 
               Text(AppStrings.appName, style: context.textStyle.brand),
             ],

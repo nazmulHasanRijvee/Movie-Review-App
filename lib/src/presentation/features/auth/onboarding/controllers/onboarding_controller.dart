@@ -35,7 +35,7 @@ class OnboardingController extends GetxController {
 
       onError: (error) {
         isSuccess = false;
-        
+
         _errorMessage = error;
       },
     );

@@ -9,19 +9,16 @@ class LoginBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
     return Stack(
       children: [
-        Positioned.fill(
-          child: Assets.images.loginBg.image(fit: .cover)
-        ),
+        Positioned.fill(child: Assets.images.loginBg.image(fit: .cover)),
 
         Positioned.fill(
           child: Container(
-            color: context.color.textFieldFillColor.withValues(alpha: 0.45)
-            )
+            color: context.color.textFieldFillColor.withValues(alpha: 0.45),
           ),
-        
+        ),
+
         child,
       ],
     );

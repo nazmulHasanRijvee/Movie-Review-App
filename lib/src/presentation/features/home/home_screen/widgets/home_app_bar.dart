@@ -1,15 +1,14 @@
-import 'package:cinephiler/src/presentation/core/theme/theme.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
-import '../../../../core/utils/asset_paths.dart';
-import '../../../core/routes/routes.dart';
+import '../../../../core/routes/routes.dart';
+import '../../../../core/theme/theme.dart';
+import '../../../../core/widgets/movie_app_logo.dart';
 import '../controllers/home_controller.dart';
 
 class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
-  const HomeAppBar({super.key, required this.userName});
-
-  final String? userName;
+  const HomeAppBar({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -21,23 +20,15 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
         mainAxisSize: .min,
 
         children: [
-          Image.asset(
-            AssetPaths.movieAppLogo,
-            height: 50,
-            width: 50,
-            fit: .contain,
-          ),
+          context.spacing.md.horizontalSpace,
 
-          const SizedBox(width: 5),
+          MovieAppLogo(width: 50.w, height: 50.h, fit: .contain),
+
+          context.spacing.sm2.horizontalSpace,
 
           Text(
-            'CINEPLEX, Hi ${userName ?? 'Stranger'}',
-            style: TextStyle(
-              // Add text theme
-              color: Colors.white,
-              fontWeight: FontWeight.bold,
-              fontSize: 14,
-            ),
+            'CINEPHILER',
+            style: context.textStyle.titleMedium,
           ),
         ],
       ),
@@ -47,7 +38,7 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
           onPressed: () {
             Get.toNamed(Routes.searchMovie.path);
           },
-          icon: Icon(Icons.search, color: Colors.white),
+          icon: Icon(Icons.search, color: context.color.icon),
         ),
 
         IconButton(
@@ -58,7 +49,8 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
 
             Get.offAllNamed(Routes.onboarding.path);
           },
-          icon: Icon(Icons.exit_to_app_rounded, color: Colors.white),
+
+          icon: Icon(Icons.exit_to_app_rounded, color: context.color.icon),
         ),
       ],
     );

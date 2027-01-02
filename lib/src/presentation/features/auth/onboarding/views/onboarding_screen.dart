@@ -22,10 +22,8 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
 
   @override
   Widget build(BuildContext context) {
-
     return Scaffold(
       body: Column(
-        
         children: [
           OnboardingStack(),
 
@@ -61,7 +59,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
       Get.toNamed(Routes.login.path, arguments: _controller.requestToken);
     } else {
       if (!mounted) return;
-      
+
       showSnackBar(
         context: context,
         text: _controller.errorMessage ?? '',

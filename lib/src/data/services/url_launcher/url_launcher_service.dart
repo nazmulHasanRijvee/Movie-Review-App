@@ -8,7 +8,9 @@ class UrlLauncherService extends GetxService {
   Future<void> launchAuthUrl(String requestToken) async {
     String redirectTo = 'redirect_to=cinephiler://auth';
 
-    final authUri = Uri.parse('${Endpoints.oAuthLink}/$requestToken?$redirectTo');
+    final authUri = Uri.parse(
+      '${Endpoints.oAuthLink}/$requestToken?$redirectTo',
+    );
 
     if (await canLaunchUrl(authUri)) {
       await launchUrl(authUri, mode: LaunchMode.externalApplication);

@@ -13,7 +13,6 @@ class MovieApp extends StatelessWidget {
   // This widget is the root of our application.
   @override
   Widget build(BuildContext context) {
-
     return ScreenUtilInit(
       designSize: const Size(360, 800),
       minTextAdapt: true,

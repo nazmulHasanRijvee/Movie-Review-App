@@ -6,20 +6,19 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'logger/app_logger.dart';
 
-
-Future<void> bootstrap () async {
-
+Future<void> bootstrap() async {
   FlutterError.onError = (details) {
     AppLogger.error(
       details.exceptionAsString(),
       error: details.exception,
-      stackTrace: details.stack);
+      stackTrace: details.stack,
+    );
   };
 
   PlatformDispatcher.instance.onError = (error, stack) {
     AppLogger.error("Uncaught async error", error: error, stackTrace: stack);
 
-    return true; // Mark the error as handled 
+    return true; // Mark the error as handled
   };
 
   SystemChrome.setSystemUIOverlayStyle(
@@ -35,5 +34,4 @@ Future<void> bootstrap () async {
 
   final sharedPreferences = await SharedPreferences.getInstance();
   Get.put<SharedPreferences>(sharedPreferences, permanent: true);
-
 }

@@ -25,7 +25,7 @@ class UnauthorizedInterceptor extends Interceptor {
 
     if (statusCode == 401 && isSessionError && hadSessionParam) {
       AppLogger.error("Unauthorized session cleared");
-      
+
       await tokenManager.clearSession(notifyExpired: true);
     }
 

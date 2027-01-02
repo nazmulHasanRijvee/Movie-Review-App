@@ -1,4 +1,3 @@
-
 extension StringEx on String {
   String showUntil(int end, [int start = 0]) {
     return length >= end ? '${substring(start, end)}...' : this;
